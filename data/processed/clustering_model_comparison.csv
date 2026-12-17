@@ -1,0 +1,5 @@
+dataset,model,k,silhouette
+ViHoRec,K-Means,2,0.3166282535004406
+ViHoRec,Hierarchical (Ward),2,0.3069014318643663
+TripAdvisor,K-Means,2,0.40989701777793647
+TripAdvisor,Hierarchical (Ward),2,0.3915514774528859
