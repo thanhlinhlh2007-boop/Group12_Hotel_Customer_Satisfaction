@@ -1,9 +1,24 @@
+# PyCharm
 .idea/
+
+# Virtual environments
 .venv/
+.venv_test/
 venv/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Jupyter Notebook
 .ipynb_checkpoints/
+
+# Operating system
 .DS_Store
 ._*
+
+# Environment variables
 .env
+
+# Temporary requirements
+requirements_local.txt
